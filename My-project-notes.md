@@ -6,6 +6,7 @@ As this is my first React project. I'm going to save my notes here for further r
 2. Created a new project using `npm init vite@latest` <br>
 _Selected framework: React_ <br>
 _Selected variant: JavaScript + SWC_
+3. Run `npm install styled-components` to install Styled Components.
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
@@ -13,11 +14,19 @@ _Selected variant: JavaScript + SWC_
 
 # Docs:
 
-### Official documentation
+### Conditional Rendering:
+[https://react.dev/learn#conditional-rendering](https://react.dev/learn#conditional-rendering)
+
+### Rendering Lists:
+[https://react.dev/learn#rendering-lists](https://react.dev/learn#rendering-lists)
+
+## Official documentation
 - React: [https://react.dev/learn](https://react.dev/learn)
 - Vite: [https://vitejs.dev/guide/](https://vitejs.dev/guide/)
+- Styled Components: [https://styled-components.com/](https://styled-components.com/)
 
-### Videos watched
+## Videos watched
 - [Learn Vite - Freecodecamp](https://www.youtube.com/watch?v=VAeRhmpcWEQ&t=3627s)
 - [Curso de React de cero (2023) - Midudev](https://www.youtube.com/watch?v=7iobxzd_2wY)
+- [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
 - [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
