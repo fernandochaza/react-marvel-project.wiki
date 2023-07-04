@@ -7,6 +7,7 @@ As this is my first React project. I'm going to save my notes here for further r
 _Selected framework: React_ <br>
 _Selected variant: JavaScript + SWC_
 3. Run `npm install styled-components` to install Styled Components.
+4. Run `npm install react-router-dom localforage match-sorter sort-by` to install React Router
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
@@ -24,6 +25,7 @@ _Selected variant: JavaScript + SWC_
 - React: [https://react.dev/learn](https://react.dev/learn)
 - Vite: [https://vitejs.dev/guide/](https://vitejs.dev/guide/)
 - Styled Components: [https://styled-components.com/](https://styled-components.com/)
+- React Router: [https://reactrouter.com/en/main/start/tutorial](https://reactrouter.com/en/main/start/tutorial)
 
 ## Videos watched
 - [Learn Vite - Freecodecamp](https://www.youtube.com/watch?v=VAeRhmpcWEQ&t=3627s)
