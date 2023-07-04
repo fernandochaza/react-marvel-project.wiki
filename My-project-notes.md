@@ -14,6 +14,7 @@ _Selected variant: JavaScript + SWC_
 # Docs:
 
 ### Official documentation
+- React: [https://react.dev/learn](https://react.dev/learn)
 - Vite: [https://vitejs.dev/guide/](https://vitejs.dev/guide/)
 
 ### Videos watched
