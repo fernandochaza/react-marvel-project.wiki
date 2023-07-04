@@ -1,0 +1,22 @@
+As this is my first React project. I'm going to save my notes here for further review.
+
+# Process:
+1. Started by creating a first template using HTML and CSS:
+[Search Results Page](https://github.com/fernandochaza/react-marvel-project/blob/master/index.html)
+2. Created a new project using `npm init vite@latest` <br>
+_Selected framework: React_ <br>
+_Selected variant: JavaScript + SWC_
+
+# CLI:
+- `npm create vite@latest react-marvel-project` -> Crete new vite project template
+- `npm install` -> Install a package. It will install the dependencies declared in the package.json file
+
+# Docs:
+
+### Official documentation
+- Vite: [https://vitejs.dev/guide/](https://vitejs.dev/guide/)
+
+### Videos watched
+- [Learn Vite - Freecodecamp](https://www.youtube.com/watch?v=VAeRhmpcWEQ&t=3627s)
+- [Curso de React de cero (2023) - Midudev](https://www.youtube.com/watch?v=7iobxzd_2wY)
+- [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
