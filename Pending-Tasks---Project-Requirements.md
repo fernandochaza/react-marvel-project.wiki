@@ -5,3 +5,9 @@
 
 ### Create Readme
 * Remember that the Marvel API-Key can't be shared. The readme must include an explanation for the end user on how to create its own API key
+
+### Use propTypes
+* They help the app
+
+### Testing
+* Create a mock object representing an API response and use that data to create a test for a component
