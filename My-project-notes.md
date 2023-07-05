@@ -6,8 +6,24 @@ As this is my first React project. I'm going to save my notes here for further r
 2. Created a new project using `npm init vite@latest` <br>
 _Selected framework: React_ <br>
 _Selected variant: JavaScript + SWC_
-3. Run `npm install styled-components` to install Styled Components.
-4. Run `npm install react-router-dom localforage match-sorter sort-by` to install React Router
+3. Install Styled Components -> `npm install styled-components`
+4. Install React Router -> `npm install react-router-dom localforage match-sorter sort-by`
+5. Install eslint -> `npx install eslint --init` <br>
+_Selected "To check syntax, find problems, and enforce code style"_<br>
+_Selected "Javascript modules (import/export)"_<br>
+_Selected "React"_<br>
+_Selected "Typescript: Yes"_<br>
+_Selected "Browser"_<br>
+_Selected "Use a popular style guide -> Standard"_<br>
+_Selected "Format for config file: Javascript"_<br><br>
+
+**This step is if using Typescript**
+6. Added the typescript config in the "parserOptions" of the .eslint.cjs -> `"project" : "./tsconfig.json"`<br>
+_Add this additional rule to the eslint config -> `"react/react-in-jsx-scope": "off"` to avoid the error message asking to import React<br>
+_Add another rule to deactivate props validation (propTypes) error -> 
+_Change default formatted in my user settings to "ESLint"<br>
+_Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixAll.eslint": true }` to automatically fix errors on save
+
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
@@ -32,3 +48,4 @@ _Selected variant: JavaScript + SWC_
 - [Curso de React de cero (2023) - Midudev](https://www.youtube.com/watch?v=7iobxzd_2wY)
 - [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
 - [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
+- [Learn useState In 15 Minutes - Web Dev Simplified](https://www.youtube.com/watch?v=O6P86uwfdR0)
