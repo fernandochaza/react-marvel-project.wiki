@@ -36,6 +36,9 @@ _Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixA
 ### Rendering Lists:
 [https://react.dev/learn#rendering-lists](https://react.dev/learn#rendering-lists)
 
+### Typescript Cheatsheet
+[https://github.com/typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react)
+
 ## Official documentation
 - React: [https://react.dev/learn](https://react.dev/learn)
 - Vite: [https://vitejs.dev/guide/](https://vitejs.dev/guide/)
