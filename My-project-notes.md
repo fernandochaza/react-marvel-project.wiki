@@ -46,5 +46,5 @@ _Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixA
 - [Learn Vite - Freecodecamp](https://www.youtube.com/watch?v=VAeRhmpcWEQ&t=3627s)
 - [Curso de React de cero (2023) - Midudev](https://www.youtube.com/watch?v=7iobxzd_2wY)
 - [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
-- [Introducción a Styled Components - Midudev](https://www.youtube.com/watch?v=LoTUrtvZQhQ&t=331s)
+- [React y TypeScript paso a paso - Midudev](https://www.youtube.com/watch?v=4lAYfsq-2TE)
 - [Learn useState In 15 Minutes - Web Dev Simplified](https://www.youtube.com/watch?v=O6P86uwfdR0)
