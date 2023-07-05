@@ -17,7 +17,7 @@ _Selected "Browser"_<br>
 _Selected "Use a popular style guide -> Standard"_<br>
 _Selected "Format for config file: Javascript"_<br><br>
 
-**This step is if using Typescript**
+**I'm not sure if I'm going to use Typescript. Next step is in case I do**
 6. Added the typescript config in the "parserOptions" of the .eslint.cjs -> `"project" : "./tsconfig.json"`<br>
 _Add this additional rule to the eslint config -> `"react/react-in-jsx-scope": "off"` to avoid the error message asking to import React<br>
 _Add another rule to deactivate props validation (propTypes) error -> 
