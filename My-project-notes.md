@@ -8,7 +8,7 @@ _Selected framework: React_ <br>
 _Selected variant: JavaScript + SWC_
 3. Install Styled Components -> `npm install styled-components`
 4. Install React Router -> `npm install react-router-dom localforage match-sorter sort-by`<br><br>
-5. Install eslint -> `npx install eslint --init` <br>
+5. Install eslint -> `npx eslint --init` <br>
 _Selected "To check syntax, find problems, and enforce code style"_<br>
 _Selected "Javascript modules (import/export)"_<br>
 _Selected "React"_<br>
