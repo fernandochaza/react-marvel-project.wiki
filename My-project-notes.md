@@ -40,7 +40,10 @@ _Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixA
 [https://react.dev/learn#rendering-lists](https://react.dev/learn#rendering-lists)
 
 ### Typescript Cheatsheet
-[https://github.com/typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react)
+[https://github.com/typescript-cheatsheets/react](https://github.com/typescript-cheatsheets/react).
+
+### Debouncing
+[https://www.freecodecamp.org/news/debouncing-explained/](https://www.freecodecamp.org/news/debouncing-explained/)
 
 ## Official documentation
 - React: [https://react.dev/learn](https://react.dev/learn)
