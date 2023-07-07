@@ -23,6 +23,9 @@ _Add another rule to deactivate props validation (propTypes) error ->
 _Change default formatted in my user settings to "ESLint"<br>
 _Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixAll.eslint": true }` to automatically fix errors on save<br><br>
 7. I decided to go forth without typescript for now.
+8. Create "SearchBar" component that will display the search bar and handle the search input by making an API call and retrieving an array with the results.
+9. Create "ResultsList" component which is a DIV that dynamically create an unordered list with the given results coming from the SearchBar API call.
+10. Added propTypes validation to the components.
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
