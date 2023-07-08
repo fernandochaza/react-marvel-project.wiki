@@ -26,6 +26,8 @@ _Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixA
 8. Create "SearchBar" component that will display the search bar and handle the search input by making an API call and retrieving an array with the results.
 9. Create "ResultsList" component which is a DIV that dynamically create an unordered list with the given results coming from the SearchBar API call.
 10. Added propTypes validation to the components.
+11. Create CardsContainer and Character Card components that display the search results. **For now, the search is only matching the character "starting with" the given query, I have to FIX that**
+12. Now I have two main useState() hooks, one that controls the results list to display below the search input and another that handles the actual form submission to show the result cards.
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
