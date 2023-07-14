@@ -1,6 +1,7 @@
 ### Requirements (ToDos)
 - The browser must be able to receive a query via the URL by entering the Marvel character name
 - Handle results PAGINATION. [https://developer.marvel.com/documentation/apiresults](https://developer.marvel.com/documentation/apiresults)
+- Handle IMAGE VAriants of cards. [https://developer.marvel.com/documentation/images](https://developer.marvel.com/documentation/images)
 - The landing page has to display cards for a random character each time the user reloads the page
 - Partial names have to return all matching results.
 - Display a modal with the character comics ordered by release date when the user clicks on a card
