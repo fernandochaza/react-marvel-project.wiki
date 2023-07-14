@@ -16,18 +16,15 @@ _Selected "Typescript: Yes"_<br>
 _Selected "Browser"_<br>
 _Selected "Use a popular style guide -> Standard"_<br>
 _Selected "Format for config file: Javascript"_<br><br>
-**I'm not sure if I'm going to use Typescript. Next step is in case I do**<br>
-6. Added the typescript config in the "parserOptions" of the .eslint.cjs -> `"project" : "./tsconfig.json"`<br>
-_Add this additional rule to the eslint config -> `"react/react-in-jsx-scope": "off"` to avoid the error message asking to import React<br>
-_Add another rule to deactivate props validation (propTypes) error -> 
-_Change default formatted in my user settings to "ESLint"<br>
-_Add this line to my user settings `  "editor.codeActionsOnSave": { "source.fixAll.eslint": true }` to automatically fix errors on save<br><br>
-7. I decided to go forth without typescript for now.
-8. Create "SearchBar" component that will display the search bar and handle the search input by making an API call and retrieving an array with the results.
-9. Create "ResultsList" component which is a DIV that dynamically create an unordered list with the given results coming from the SearchBar API call.
-10. Added propTypes validation to the components.
-11. Create CardsContainer and Character Card components that display the search results. **For now, the search is only matching the character "starting with" the given query, I have to FIX that**
-12. Now I have two main useState() hooks, one that controls the results list to display below the search input and another that handles the actual form submission to show the result cards.
+
+6. Create "SearchBar" component that will display the search bar and handle the search input by making an API call and retrieving an array with the results.
+7. Create "ResultsList" component which is a DIV that dynamically create an unordered list with the given results coming from the SearchBar API call.
+8. Added propTypes validation to the components.
+9. Create CardsContainer and Character Card components that display the search results. **For now, the search is only matching the character "starting with" the given query, I have to FIX that**
+10. Now I have two main useState() hooks, one that controls the results list to display below the search input and another that handles the actual form submission to show the result cards.
+11. Add debouncing to avoid API calls when typing the query
+12. Created the Header component.
+13. Use styled-components to style the header and search bar.
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
