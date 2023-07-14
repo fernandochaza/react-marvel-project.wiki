@@ -25,6 +25,7 @@ _Selected "Format for config file: Javascript"_<br><br>
 11. Add debouncing to avoid API calls when typing the query
 12. Created the Header component.
 13. Use styled-components to style the header and search bar.
+14. Installed md5 `npm install md5` to handle server-side requests
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
