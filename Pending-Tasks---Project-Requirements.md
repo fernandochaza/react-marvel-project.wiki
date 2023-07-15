@@ -38,5 +38,5 @@ _For example, a user with a public key of "1234" and a private key of "abcd" cou
 ### Tutorials
 - [Learn React Query In 50 Minutes - Web Dev Simplified](https://www.youtube.com/watch?v=r8Dg0KVnfMA)
 
-### Use propTypes (√)
+### Use propTypes **(√ DONE)**
 * It helps the app to ensure correct variable types and avoid errors
