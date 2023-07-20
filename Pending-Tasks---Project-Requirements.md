@@ -2,8 +2,8 @@
 - The browser must be able to receive a query via the URL by entering the Marvel character name **(√ DONE)**
 - Handle results PAGINATION. [https://developer.marvel.com/documentation/apiresults](https://developer.marvel.com/documentation/apiresults)
 - Handle IMAGE VAriants of cards. [https://developer.marvel.com/documentation/images](https://developer.marvel.com/documentation/images)
-- The landing page has to display cards for a random character each time the user reloads the page
-- Partial names have to return all matching results.
+- The landing page has to display cards for a random character each time the user reloads the page **(√ DONE)**
+- Partial names have to return all matching results. **(x CAN'T APPLY?)**
 - Display a modal with the character comics ordered by release date when the user clicks on a card
 - Allow the search to query by comic name
 - The search has to be the capacity to be saved as favorite and persist using localstorage
@@ -18,7 +18,6 @@ Spider-Man #22”`And retrieve the character card that, when clicked, displays o
 - Handle Authentication for Server-Side Calls:
 
 _Server-side applications must pass two parameters in addition to the apikey parameter:_
-
 _ts - a timestamp (or other long string which can change on a request-by-request basis)_
 _hash - a md5 digest of the ts parameter, your private key and your public key (e.g. md5(ts+privateKey+publicKey)_
 _For example, a user with a public key of "1234" and a private key of "abcd" could construct a valid call as follows: http://gateway.marvel.com/v1/public/comics?ts=1&apikey=1234&hash=ffd275c5130566a2916217b101f26150 (the hash value is the md5 digest of 1abcd1234)_
