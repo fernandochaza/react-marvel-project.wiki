@@ -25,7 +25,9 @@ _Selected "Format for config file: Javascript"_<br><br>
 11. Add debouncing to avoid API calls when typing the query
 12. Created the Header component.
 13. Use styled-components to style the header and search bar.
-14. Installed md5 `npm install md5` to handle server-side requests
+14. Installed md5 `npm install md5` to handle server-side requests.
+15. Disable eslint rules that crashes with Prettier -> `npm install --save-dev eslint-config-prettier` _add "prettier" in the eslint config "extends" section_
+16. Change CardsContainer code and use children props to reduce code repetition.
 
 # CLI:
 - `npm create vite@latest react-marvel-project` -> Crete new vite project template
