@@ -6,7 +6,7 @@
 - Partial names have to return all matching results. **(x CAN'T APPLY?)**
 - Display a modal with the character comics ordered by release date when the user clicks on a card
 - Allow the search to query by comic name
-- The search has to be the capacity to be saved as favorite and persist using localstorage
+- The search has to be the capacity to be saved as favorite and persist using localstorage **(√ DONE)**
 - Searching via URL must accept this syntax: `http://my.app.com/?character=”spiderman”&comic=”The Amazing
 Spider-Man #22”`And retrieve the character card that, when clicked, displays only the searched comic.
 
