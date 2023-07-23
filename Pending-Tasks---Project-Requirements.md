@@ -14,6 +14,9 @@ Spider-Man #22”`And retrieve the character card that, when clicked, displays o
 - [https://developer.marvel.com/documentation/generalinfo](https://developer.marvel.com/documentation/generalinfo)
 - Test API request
 - API requests have to take the input string as a parameter and look for both **Marvel Character** and **Comics**
+- Create a footer to display API Attribution:
+`You must attribute Marvel as the source of data whenever you display any results from the Marvel Comics API. Please use the following text on every application screen or web page which displays the API result:`
+`"Data provided by Marvel. © 2014 Marvel"`
 
 - Handle Authentication for Server-Side Calls:
 
