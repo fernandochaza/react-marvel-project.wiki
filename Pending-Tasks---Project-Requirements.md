@@ -1,10 +1,10 @@
 ### Requirements (ToDos)
 - The browser must be able to receive a query via the URL by entering the Marvel character name **(√ DONE)**
-- Handle results PAGINATION. [https://developer.marvel.com/documentation/apiresults](https://developer.marvel.com/documentation/apiresults)
-- Handle IMAGE VAriants of cards. [https://developer.marvel.com/documentation/images](https://developer.marvel.com/documentation/images)
+- Handle results PAGINATION. [https://developer.marvel.com/documentation/apiresults](https://developer.marvel.com/documentation/apiresults) **(√ DONE)**
+- Handle IMAGE VAriants of cards. [https://developer.marvel.com/documentation/images](https://developer.marvel.com/documentation/images) **(√ DONE)**
 - The landing page has to display cards for a random character each time the user reloads the page **(√ DONE)**
 - Partial names have to return all matching results. **(x CAN'T APPLY?)**
-- Display a modal with the character comics ordered by release date when the user clicks on a card
+- Display a modal with the character comics ordered by release date when the user clicks on a card **(√ DONE)**
 - Allow the search to query by comic name
 - The search has to be the capacity to be saved as favorite and persist using localstorage **(√ DONE)**
 - Searching via URL must accept this syntax: `http://my.app.com/?character=”spiderman”&comic=”The Amazing
@@ -26,7 +26,7 @@ _hash - a md5 digest of the ts parameter, your private key and your public key (
 _For example, a user with a public key of "1234" and a private key of "abcd" could construct a valid call as follows: http://gateway.marvel.com/v1/public/comics?ts=1&apikey=1234&hash=ffd275c5130566a2916217b101f26150 (the hash value is the md5 digest of 1abcd1234)_
 
 ### Create Readme
-* Remember that the Marvel API-Key can't be shared. The readme must include an explanation for the end user on how to create its own API key
+* Remember that the Marvel API-Key can't be shared. The readme must include an explanation for the end user on how to create its own API key **(√ DONE)**
 
 ### Implement React Query
 * Reduces complexity of fetching API
